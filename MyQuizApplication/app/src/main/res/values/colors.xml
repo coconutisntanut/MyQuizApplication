@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="thistle">#e2cfea</color>
+    <color name="amethyst">#9567c3</color>
+    <color name="royal_purple">#6247aa</color>
+
+</resources>
